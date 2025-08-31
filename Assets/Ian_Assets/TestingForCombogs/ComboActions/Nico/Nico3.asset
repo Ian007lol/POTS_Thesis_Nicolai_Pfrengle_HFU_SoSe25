@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76356efe6d42eb04a86d18e91e69c659, type: 3}
+  m_Name: Nico3
+  m_EditorClassIdentifier: 
+  actionName: Nico3
+  animation: {fileID: 7400000, guid: 18fc9e2a70d45ab44a430c2b48a75c17, type: 2}
+  animationTamashi: {fileID: 7400000, guid: b5cabe66ca8088f45af9958f691dacd3, type: 2}
+  duration: 0.3
+  inputWindow: 0.6
+  keyCode: 332
+  colliders:
+  - offset: {x: 30.66, y: 20}
+    size: {x: 40, y: 30}
+    startTime: 0.1
+    endTime: 0.2
+    knockback: {x: 2, y: -5}
+    pullStrength: 0
+    damage: 50
+    stunDuration: 3
